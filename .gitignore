@@ -1,0 +1,7 @@
+# finnhicks52 local ignores (c8a60f)
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+.turbo/
+.env.local
